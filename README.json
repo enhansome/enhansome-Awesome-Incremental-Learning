@@ -343,7 +343,7 @@
                 "open_issues": 2,
                 "owner": "LAMDA-CL",
                 "repo": "Prism",
-                "stars": 55,
+                "stars": 56,
                 "topics": [
                   "continual-learning",
                   "incremental-learning",
@@ -915,6 +915,27 @@
             },
             {
               "node_type": "item",
+              "title": "Parameterized Prompt for Incremental Object Detection (CVPR 2026) [paper",
+              "description": "EMLS-ICTCAS/P2IOD",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Code for Parameterized Prompt for Incremental Object Detection",
+                "homepage": null,
+                "id": 1165474090,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-04-25T08:26:52Z",
+                "open_issues": 1,
+                "owner": "EMLS-ICTCAS",
+                "repo": "P2IOD",
+                "stars": 9,
+                "topics": []
+              },
+              "first_seen": "2026-10-26T14:47:38.193Z"
+            },
+            {
+              "node_type": "item",
               "title": "BriMA: Bridged Modality Adaptation for Multi-Modal Continual Action Quality Assessment (CVPR 2026) [paper",
               "description": "ZhouKanglei/BriMA",
               "children": [],
@@ -933,27 +954,6 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T19:50:56.096Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Parameterized Prompt for Incremental Object Detection (CVPR 2026) [paper",
-              "description": "EMLS-ICTCAS/P2IOD",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Code for Parameterized Prompt for Incremental Object Detection",
-                "homepage": null,
-                "id": 1165474090,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-04-25T08:26:52Z",
-                "open_issues": 1,
-                "owner": "EMLS-ICTCAS",
-                "repo": "P2IOD",
-                "stars": 8,
-                "topics": []
-              },
-              "first_seen": "2026-10-26T14:47:38.193Z"
             },
             {
               "node_type": "item",
@@ -1818,7 +1818,7 @@
                 "open_issues": 9,
                 "owner": "OSU-NLP-Group",
                 "repo": "HippoRAG",
-                "stars": 4145,
+                "stars": 4146,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:50:56.096Z"
@@ -1839,7 +1839,7 @@
                 "open_issues": 2,
                 "owner": "aimagelab",
                 "repo": "mammoth",
-                "stars": 852,
+                "stars": 853,
                 "topics": [
                   "continual-learning",
                   "dark-experience-replay",
@@ -1914,7 +1914,7 @@
                 "open_issues": 3,
                 "owner": "jan-ackermann",
                 "repo": "cl-splats",
-                "stars": 69,
+                "stars": 70,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:50:56.096Z"
@@ -3376,6 +3376,27 @@
             },
             {
               "node_type": "item",
+              "title": "Handling Spatial-Temporal Data Heterogeneity for Federated Continual Learning via Tail Anchor (CVPR 2025) [paper",
+              "description": "SkyOfBeginning/FedTA_CVPR2025",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 941906611,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2025-06-13T12:38:29Z",
+                "open_issues": 1,
+                "owner": "SkyOfBeginning",
+                "repo": "FedTA_CVPR2025",
+                "stars": 10,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T19:50:56.096Z"
+            },
+            {
+              "node_type": "item",
               "title": "Adapt-$\\infty$: Scalable Continual Multimodal Instruction Tuning via Dynamic Data Selection (ICLR 2025) [paper",
               "description": "adymaharana/adapt-inf",
               "children": [],
@@ -3495,27 +3516,6 @@
                 "open_issues": 5,
                 "owner": "kx-wu",
                 "repo": "AVQACL",
-                "stars": 9,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T19:50:56.096Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Handling Spatial-Temporal Data Heterogeneity for Federated Continual Learning via Tail Anchor (CVPR 2025) [paper",
-              "description": "SkyOfBeginning/FedTA_CVPR2025",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 941906611,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2025-06-13T12:38:29Z",
-                "open_issues": 1,
-                "owner": "SkyOfBeginning",
-                "repo": "FedTA_CVPR2025",
                 "stars": 9,
                 "topics": []
               },
@@ -4384,7 +4384,7 @@
                 "open_issues": 120,
                 "owner": "microsoft",
                 "repo": "LMOps",
-                "stars": 4482,
+                "stars": 4481,
                 "topics": [
                   "agi",
                   "gpt",
@@ -4417,7 +4417,7 @@
                 "open_issues": 2,
                 "owner": "aimagelab",
                 "repo": "mammoth",
-                "stars": 852,
+                "stars": 853,
                 "topics": [
                   "continual-learning",
                   "dark-experience-replay",
@@ -4447,7 +4447,7 @@
                 "open_issues": 2,
                 "owner": "aimagelab",
                 "repo": "mammoth",
-                "stars": 852,
+                "stars": 853,
                 "topics": [
                   "continual-learning",
                   "dark-experience-replay",
@@ -7796,7 +7796,7 @@
                 "open_issues": 2,
                 "owner": "aimagelab",
                 "repo": "mammoth",
-                "stars": 852,
+                "stars": 853,
                 "topics": [
                   "continual-learning",
                   "dark-experience-replay",
@@ -8735,7 +8735,7 @@
                 "open_issues": 2,
                 "owner": "aimagelab",
                 "repo": "mammoth",
-                "stars": 852,
+                "stars": 853,
                 "topics": [
                   "continual-learning",
                   "dark-experience-replay",
@@ -9617,7 +9617,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T17:47:30.287Z",
+    "last_updated": "2026-11-28T16:34:58.915Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Incremental Learning",
