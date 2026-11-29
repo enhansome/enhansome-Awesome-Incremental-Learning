@@ -411,7 +411,7 @@
                 "open_issues": 0,
                 "owner": "YutingLi0606",
                 "repo": "Idempotent-Continual-Learning",
-                "stars": 34,
+                "stars": 35,
                 "topics": [
                   "computer-vision",
                   "continual-learning",
@@ -1283,7 +1283,7 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-11-08T07:35:02Z",
-                "open_issues": 3,
+                "open_issues": 4,
                 "owner": "Frank-lilinjie",
                 "repo": "CVPR26-QKD",
                 "stars": 3,
@@ -1328,6 +1328,27 @@
                 "open_issues": 0,
                 "owner": "kellian-cottart",
                 "repo": "active-continual-learning-bayesianbinn",
+                "stars": 3,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T19:50:56.096Z"
+            },
+            {
+              "node_type": "item",
+              "title": "ECA: Efficient Continual Alignment for Open-Ended Image-to-Text Generation. (ICML 2026) [paper",
+              "description": "Snowball0823/ECA",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "ECA: Efficient Continual Alignment for Open-Ended Image-to-Text Generation",
+                "homepage": null,
+                "id": 944826111,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-06-25T15:02:33Z",
+                "open_issues": 1,
+                "owner": "Snowball0823",
+                "repo": "ECA",
                 "stars": 3,
                 "topics": []
               },
@@ -1433,27 +1454,6 @@
                 "open_issues": 1,
                 "owner": "AnAppleCore",
                 "repo": "CE4L",
-                "stars": 2,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T19:50:56.096Z"
-            },
-            {
-              "node_type": "item",
-              "title": "ECA: Efficient Continual Alignment for Open-Ended Image-to-Text Generation. (ICML 2026) [paper",
-              "description": "Snowball0823/ECA",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "ECA: Efficient Continual Alignment for Open-Ended Image-to-Text Generation",
-                "homepage": null,
-                "id": 944826111,
-                "language": "Python",
-                "license": "NOASSERTION",
-                "last_commit": "2026-06-25T15:02:33Z",
-                "open_issues": 1,
-                "owner": "Snowball0823",
-                "repo": "ECA",
                 "stars": 2,
                 "topics": []
               },
@@ -1818,7 +1818,7 @@
                 "open_issues": 9,
                 "owner": "OSU-NLP-Group",
                 "repo": "HippoRAG",
-                "stars": 4146,
+                "stars": 4145,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:50:56.096Z"
@@ -2925,6 +2925,27 @@
             },
             {
               "node_type": "item",
+              "title": "SEFE: Superficial and Essential Forgetting Eliminator for Multimodal Continual Instruction Tuning (ICML 2025) [paper",
+              "description": "jinpeng0528/SEFE",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 976460770,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2025-05-06T01:34:27Z",
+                "open_issues": 1,
+                "owner": "jinpeng0528",
+                "repo": "SEFE",
+                "stars": 15,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T19:50:56.096Z"
+            },
+            {
+              "node_type": "item",
               "title": "Demystifying Catastrophic Forgetting in Two-Stage Incremental Object Detector (ICML 2025) [paper",
               "description": "fanrena/NSGP-RePRE",
               "children": [],
@@ -3023,27 +3044,6 @@
                 "open_issues": 3,
                 "owner": "JiahuaDong",
                 "repo": "HVPL",
-                "stars": 14,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T19:50:56.096Z"
-            },
-            {
-              "node_type": "item",
-              "title": "SEFE: Superficial and Essential Forgetting Eliminator for Multimodal Continual Instruction Tuning (ICML 2025) [paper",
-              "description": "jinpeng0528/SEFE",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 976460770,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2025-05-06T01:34:27Z",
-                "open_issues": 1,
-                "owner": "jinpeng0528",
-                "repo": "SEFE",
                 "stars": 14,
                 "topics": []
               },
@@ -4692,7 +4692,7 @@
                 "open_issues": 1,
                 "owner": "linlany",
                 "repo": "RAPF",
-                "stars": 53,
+                "stars": 52,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:50:56.096Z"
@@ -9617,7 +9617,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:34:58.915Z",
+    "last_updated": "2026-11-29T16:41:23.316Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Incremental Learning",
