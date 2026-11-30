@@ -301,7 +301,7 @@
                 "open_issues": 5,
                 "owner": "XSkill-Agent",
                 "repo": "XSkill",
-                "stars": 281,
+                "stars": 280,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:50:56.096Z"
@@ -340,10 +340,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-27T08:05:00Z",
-                "open_issues": 2,
+                "open_issues": 3,
                 "owner": "LAMDA-CL",
                 "repo": "Prism",
-                "stars": 56,
+                "stars": 57,
                 "topics": [
                   "continual-learning",
                   "incremental-learning",
@@ -1818,7 +1818,7 @@
                 "open_issues": 9,
                 "owner": "OSU-NLP-Group",
                 "repo": "HippoRAG",
-                "stars": 4145,
+                "stars": 4146,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:50:56.096Z"
@@ -4384,7 +4384,7 @@
                 "open_issues": 120,
                 "owner": "microsoft",
                 "repo": "LMOps",
-                "stars": 4481,
+                "stars": 4480,
                 "topics": [
                   "agi",
                   "gpt",
@@ -7358,7 +7358,7 @@
                 "open_issues": 0,
                 "owner": "ShiWuxuan",
                 "repo": "ICCV2023-PRAKA",
-                "stars": 30,
+                "stars": 29,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:50:56.096Z"
@@ -9617,7 +9617,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:41:23.316Z",
+    "last_updated": "2026-11-30T20:45:01.885Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Incremental Learning",
@@ -9629,7 +9629,7 @@
       "open_issues": 7,
       "owner": "xialeiliu",
       "repo": "Awesome-Incremental-Learning",
-      "stars": 4531,
+      "stars": 4532,
       "topics": []
     },
     "original_repository_sha": "443b8644469f70f824ffe16b6bbb34c781c3d327",
