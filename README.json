@@ -76,6 +76,31 @@
         },
         {
           "node_type": "item",
+          "title": "Continual Learning of Large Language Models: A Comprehensive Survey (arXiv 2024) [paper",
+          "description": "Wang-ML-Lab/llm-continual-learning-survey",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "[CSUR 2025] Continual Learning of Large Language Models: A Comprehensive Survey",
+            "homepage": null,
+            "id": 785461796,
+            "language": null,
+            "license": null,
+            "last_commit": "2025-12-23T05:11:36Z",
+            "open_issues": 1,
+            "owner": "Wang-ML-Lab",
+            "repo": "llm-continual-learning-survey",
+            "stars": 571,
+            "topics": [
+              "continual-learning",
+              "large-language-model",
+              "llm"
+            ]
+          },
+          "first_seen": "2026-08-28T19:50:56.096Z"
+        },
+        {
+          "node_type": "item",
           "title": "Class-incremental learning: survey and performance evaluation (TPAMI 2022) [paper",
           "description": "mmasana/FACIL",
           "children": [],
@@ -100,31 +125,6 @@
               "machine-learning",
               "reproducible-research",
               "survey"
-            ]
-          },
-          "first_seen": "2026-08-28T19:50:56.096Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Continual Learning of Large Language Models: A Comprehensive Survey (arXiv 2024) [paper",
-          "description": "Wang-ML-Lab/llm-continual-learning-survey",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "[CSUR 2025] Continual Learning of Large Language Models: A Comprehensive Survey",
-            "homepage": null,
-            "id": 785461796,
-            "language": null,
-            "license": null,
-            "last_commit": "2025-12-23T05:11:36Z",
-            "open_issues": 1,
-            "owner": "Wang-ML-Lab",
-            "repo": "llm-continual-learning-survey",
-            "stars": 570,
-            "topics": [
-              "continual-learning",
-              "large-language-model",
-              "llm"
             ]
           },
           "first_seen": "2026-08-28T19:50:56.096Z"
@@ -551,7 +551,7 @@
                 "open_issues": 2,
                 "owner": "haodotgu",
                 "repo": "EBLoRA",
-                "stars": 20,
+                "stars": 21,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:50:56.096Z"
@@ -614,7 +614,7 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-03-01T02:16:44Z",
-                "open_issues": 2,
+                "open_issues": 1,
                 "owner": "datake",
                 "repo": "FAME",
                 "stars": 16,
@@ -703,27 +703,6 @@
             },
             {
               "node_type": "item",
-              "title": "MergeTune: Continued Fine-Tuning of Vision-Language Models (ICLR 2026) [paper",
-              "description": "X-UP-SI/MERGETUNE",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Code for MERGETUNE: CONTINUED FINE-TUNING OF VISION-LANGUAGE MODELS",
-                "homepage": null,
-                "id": 1132773045,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-02-25T23:27:06Z",
-                "open_issues": 0,
-                "owner": "X-UP-SI",
-                "repo": "MERGETUNE",
-                "stars": 13,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T19:50:56.096Z"
-            },
-            {
-              "node_type": "item",
               "title": "Little By Little: Continual Learning via Incremental Mixture of Rank-1 Associative Memory Experts (ICML 2026) [paper",
               "description": "Artificer-AI-Lab/MoRAM",
               "children": [],
@@ -738,6 +717,27 @@
                 "open_issues": 1,
                 "owner": "Artificer-AI-Lab",
                 "repo": "MoRAM",
+                "stars": 14,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T19:50:56.096Z"
+            },
+            {
+              "node_type": "item",
+              "title": "MergeTune: Continued Fine-Tuning of Vision-Language Models (ICLR 2026) [paper",
+              "description": "X-UP-SI/MERGETUNE",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Code for MERGETUNE: CONTINUED FINE-TUNING OF VISION-LANGUAGE MODELS",
+                "homepage": null,
+                "id": 1132773045,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-02-25T23:27:06Z",
+                "open_issues": 0,
+                "owner": "X-UP-SI",
+                "repo": "MERGETUNE",
                 "stars": 13,
                 "topics": []
               },
@@ -1818,7 +1818,7 @@
                 "open_issues": 9,
                 "owner": "OSU-NLP-Group",
                 "repo": "HippoRAG",
-                "stars": 4152,
+                "stars": 4158,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:50:56.096Z"
@@ -2690,6 +2690,27 @@
             },
             {
               "node_type": "item",
+              "title": "SMoLoRA: Exploring and Defying Dual Catastrophic Forgetting in Continual Visual Instruction Tuning (ICCV 2025) [paper",
+              "description": "Minato-Zackie/SMoLoRA",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "This is the official code implementation of \"SMoLoRA: Exploring and Defying Dual Catastrophic Forgetting in Continual Visual Instruction Tuning\"",
+                "homepage": null,
+                "id": 1009960890,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-02-27T14:42:40Z",
+                "open_issues": 1,
+                "owner": "Minato-Zackie",
+                "repo": "SMoLoRA",
+                "stars": 19,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T19:50:56.096Z"
+            },
+            {
+              "node_type": "item",
               "title": "Integrating Task-Specific and Universal Adapters for Pre-Trained Model-based Class-Incremental Learning (ICCV 2025) [paper",
               "description": "LAMDA-CL/ICCV2025-TUNA",
               "children": [],
@@ -2793,27 +2814,6 @@
                 "owner": "scarlet0703",
                 "repo": "LoRA-Sub-DRS",
                 "stars": 19,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T19:50:56.096Z"
-            },
-            {
-              "node_type": "item",
-              "title": "SMoLoRA: Exploring and Defying Dual Catastrophic Forgetting in Continual Visual Instruction Tuning (ICCV 2025) [paper",
-              "description": "Minato-Zackie/SMoLoRA",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "This is the official code implementation of \"SMoLoRA: Exploring and Defying Dual Catastrophic Forgetting in Continual Visual Instruction Tuning\"",
-                "homepage": null,
-                "id": 1009960890,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-02-27T14:42:40Z",
-                "open_issues": 1,
-                "owner": "Minato-Zackie",
-                "repo": "SMoLoRA",
-                "stars": 18,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:50:56.096Z"
@@ -5223,7 +5223,7 @@
                 "open_issues": 0,
                 "owner": "zugexiaodui",
                 "repo": "VPTinNSforCL",
-                "stars": 27,
+                "stars": 28,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:50:56.096Z"
@@ -9617,7 +9617,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:19:47.342Z",
+    "last_updated": "2026-12-03T09:45:12.293Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Incremental Learning",
@@ -9629,7 +9629,7 @@
       "open_issues": 7,
       "owner": "xialeiliu",
       "repo": "Awesome-Incremental-Learning",
-      "stars": 4533,
+      "stars": 4534,
       "topics": []
     },
     "original_repository_sha": "443b8644469f70f824ffe16b6bbb34c781c3d327",
